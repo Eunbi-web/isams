@@ -40,7 +40,7 @@
 <td><span class="badge {{ $session->status==='Completed'?'b-s':($session->status==='Scheduled'?'b-p':'b-i') }}">{{ $session->status }}</span></td>
 <td><div style="display:flex;gap:4px;">
 @if($session->status!=='Completed')
-<button type="button" onclick="openModal('scheduleModal-{{ $session->id }}')" class="btn btn-sm" style="background:#1a4a6b;color:#fff;" title="Schedule"><i class="fas fa-calendar-plus"></i></button>
+<button type="button" onclick="openModal('scheduleModal-{{ $session->id }}')" class="btn btn-sm" style="background:var(--info);color:#fff;" title="Schedule"><i class="fas fa-calendar-plus"></i></button>
 <button type="button" onclick="openModal('completeModal-{{ $session->id }}')" class="btn btn-s btn-sm" title="Complete"><i class="fas fa-check"></i></button>
 @endif
 <button type="button" class="btn btn-o btn-sm" style="background:var(--gp);color:var(--gm);" onclick="openNarrative({{ $session->id }})" title="AI Narrative Report"><i class="fas fa-robot"></i></button>

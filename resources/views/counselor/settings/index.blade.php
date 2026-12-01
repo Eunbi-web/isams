@@ -7,7 +7,7 @@
 
 {{-- Scheduling Mode --}}
 <div class="card an mb3" style="border:2px solid var(--info);">
-<div class="ch" style="background:linear-gradient(135deg,#0a1f2e,#14507a);gap:12px;">
+<div class="ch" style="gap:12px;">
 <div class="si g" style="width:42px;height:42px;border-radius:12px;font-size:17px;"><i class="fas fa-calendar-check"></i></div>
 <div><h2 style="color:#fff;">Counseling Scheduling Mode</h2><div style="font-size:12px;color:rgba(255,255,255,.65);">How students request counseling sessions</div></div>
 </div>

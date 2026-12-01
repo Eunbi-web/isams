@@ -61,14 +61,14 @@
 
         /* Dark mode overrides */
         body[data-theme="dark"] {
-            --bg:            #0b1220;
-            --bg-card:       #0f1a2d;
-            --sidebar-bg:    #081022;
-            --sidebar-text:  #9fb3c8;
-            --sidebar-hover: #1a3a5c;
-            --text:          #dbe8f5;
-            --text-muted:    #6f8aa7;
-            --border:        rgba(160,190,220,0.22);
+            --bg:            #0f1512;
+            --bg-card:       #161e19;
+            --sidebar-bg:    #0a0f0c;
+            --sidebar-text:  #93a89a;
+            --sidebar-hover: #1d2d22;
+            --text:          #dfe7e1;
+            --text-muted:    #8aa294;
+            --border:        rgba(170,200,180,0.15);
             --shadow:        0 8px 30px rgba(0,0,0,0.35);
         }
 

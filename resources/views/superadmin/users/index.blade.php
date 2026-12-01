@@ -25,7 +25,7 @@
 @case('superadmin')<span class="badge" style="background:#5c2d91;color:#fff;"><i class="fas fa-crown" style="margin-right:4px;font-size:9px;"></i>Super Admin</span>@break
 @case('admin')<span class="badge b-p">Admin</span>@break
 @case('officer')<span class="badge b-i">Officer</span>@break
-@case('counselor')<span class="badge" style="background:#1a4a6b;color:#fff;">Counselor</span>@break
+@case('counselor')<span class="badge" style="background:var(--info);color:#fff;">Counselor</span>@break
 @case('scholarship')<span class="badge" style="background:#1a4a2e;color:#fff;">Scholarship</span>@break
 @default<span class="badge b-gray">Student</span>
 @endswitch</td>

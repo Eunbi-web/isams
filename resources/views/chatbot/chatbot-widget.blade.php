@@ -54,6 +54,7 @@
     font-size: 20px; transition: transform 0.3s ease, opacity 0.3s ease;
 }
 .isams-chat-toggle:hover { transform: scale(1.06); }
+.isams-chat-toggle.isams-chat-open { opacity: 0; pointer-events: none; transform: scale(0.5); }
 .isams-chat-toggle.isams-chat-open i { display: inline-block; transition: transform 0.5s ease; transform: rotate(360deg); }
 .isams-chat-toggle.isams-chat-unread { animation: isams-chat-pulse 2s infinite; }
 @keyframes isams-chat-pulse {
@@ -70,18 +71,18 @@
     font-family: 'DM Sans', sans-serif; line-height: 1;
 }
 .isams-chat-panel {
-    position: fixed; bottom: 96px; right: 28px; z-index: 9998;
-    width: 360px; max-height: 520px;
+    position: fixed; top: 16px; right: 16px; bottom: 16px; z-index: 9998;
+    width: 400px; max-width: calc(100vw - 32px);
     background: var(--card); border: 1.5px solid var(--bd); border-radius: 16px;
-    box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+    box-shadow: -18px 0 50px rgba(0,0,0,0.28);
     display: none; flex-direction: column; overflow: hidden;
     font-family: 'DM Sans', sans-serif;
-    animation: isams-chat-slideup 0.25s ease-out;
+    animation: isams-chat-slidein 0.3s cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 .isams-chat-panel.isams-chat-visible { display: flex; }
-@keyframes isams-chat-slideup {
-    from { opacity: 0; transform: translateY(16px); }
-    to { opacity: 1; transform: translateY(0); }
+@keyframes isams-chat-slidein {
+    from { opacity: 0; transform: translateX(70px); }
+    to { opacity: 1; transform: translateX(0); }
 }
 .isams-chat-header {
     background: linear-gradient(135deg, #0d3318, #1a6b2f);
@@ -112,12 +113,13 @@
 }
 .isams-chat-minimize:hover { color: #fff; }
 .isams-chat-messages {
-    overflow-y: auto; max-height: 280px; padding: 12px;
+    overflow-y: auto; flex: 1; min-height: 120px; padding: 12px;
     display: flex; flex-direction: column; gap: 8px;
     background: var(--bg);
 }
 .isams-chat-row { display: flex; gap: 6px; align-items: flex-end; }
 .isams-chat-row.isams-chat-user-row { justify-content: flex-end; }
+.isams-chat-row > div:last-child { max-width: 82%; min-width: 0; }
 .isams-chat-bot-avatar {
     width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
     background: var(--gp); color: var(--gm);
@@ -125,8 +127,8 @@
     font-size: 11px;
 }
 .isams-chat-bubble {
-    max-width: 85%; padding: 8px 12px; font-size: 13px; line-height: 1.5;
-    word-wrap: break-word;
+    padding: 8px 12px; font-size: 13px; line-height: 1.5;
+    word-wrap: break-word; overflow-wrap: break-word;
 }
 .isams-chat-bubble.isams-chat-bot {
     background: var(--gp); color: var(--tx);
@@ -186,10 +188,10 @@
 .isams-chat-send:disabled { opacity: 0.5; cursor: not-allowed; }
 @media (max-width: 900px) {
     .isams-chat-toggle { bottom: 20px; right: 16px; }
-    .isams-chat-panel { right: 16px; }
+    .isams-chat-panel { top: 12px; right: 12px; bottom: 12px; width: 360px; }
 }
 @media (max-width: 480px) {
-    .isams-chat-panel { width: calc(100vw - 32px); right: 16px; }
+    .isams-chat-panel { width: calc(100vw - 24px); right: 12px; top: 12px; bottom: 12px; }
 }
 </style>
 

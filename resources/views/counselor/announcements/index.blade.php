@@ -9,7 +9,7 @@
 
 @forelse($announcements as $ann)
 <div class="card an mb2">
-<div class="ch"><i class="fas fa-bullhorn" style="color:var(--y);"></i><h2 style="font-size:15px;">{{ $ann->title }}</h2><div class="ch-acts"><span class="mono tm" style="font-size:11px;">{{ $ann->published_at?->format('M d Y')??$ann->created_at->format('M d Y') }}</span><button type="button" onclick="openModal('editModal-{{ $ann->id }}')" class="btn btn-sm" style="background:#1a4a6b;color:#fff;" title="Edit"><i class="fas fa-pen"></i></button><button type="button" class="btn btn-d btn-sm" data-ajax-delete="true" data-url="{{ route('counselor.announcements.destroy', $ann->id) }}" data-confirm="Delete this announcement? Students will no longer see it." title="Delete"><i class="fas fa-trash"></i></button></div></div>
+<div class="ch"><i class="fas fa-bullhorn" style="color:var(--y);"></i><h2 style="font-size:15px;">{{ $ann->title }}</h2><div class="ch-acts"><span class="mono tm" style="font-size:11px;">{{ $ann->published_at?->format('M d Y')??$ann->created_at->format('M d Y') }}</span><button type="button" onclick="openModal('editModal-{{ $ann->id }}')" class="btn btn-sm" style="background:var(--info);color:#fff;" title="Edit"><i class="fas fa-pen"></i></button><button type="button" class="btn btn-d btn-sm" data-ajax-delete="true" data-url="{{ route('counselor.announcements.destroy', $ann->id) }}" data-confirm="Delete this announcement? Students will no longer see it." title="Delete"><i class="fas fa-trash"></i></button></div></div>
 <div class="cb" style="font-size:13px;line-height:1.6;">{{ $ann->body }}</div>
 </div>
 
