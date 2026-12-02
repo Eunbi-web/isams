@@ -100,6 +100,7 @@ select.fc option{background:var(--card);}
 .d1{animation-delay:.05s}.d2{animation-delay:.1s}.d3{animation-delay:.15s}
 ::-webkit-scrollbar{width:5px;height:5px;}::-webkit-scrollbar-track{background:var(--card);}::-webkit-scrollbar-thumb{background:var(--bd);border-radius:10px;}
 @media(max-width:900px){.sidebar{transform:translateX(-100%)}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.mob-toggle{display:flex}.g2,.g3{grid-template-columns:1fr}.topbar{padding:0 14px;gap:10px}.page{padding:14px}.tp-sub{display:none}}
+@media(max-width:620px){body{overflow-x:hidden}.main{min-width:0}.school-chip,.sa-chip,.school-badge{display:none}.sg,.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ch{flex-wrap:wrap;row-gap:8px}.elig-banner{flex-wrap:wrap}.tp-title{font-size:15px}}
 .sb-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:99;backdrop-filter:blur(2px);}
 .sb-backdrop.open{display:block;}
 </style><!--pjax-styles-start-->@stack('styles')<!--pjax-styles-end--></head>

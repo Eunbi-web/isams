@@ -54,7 +54,7 @@
     font-size: 20px; transition: transform 0.3s ease, opacity 0.3s ease;
 }
 .isams-chat-toggle:hover { transform: scale(1.06); }
-.isams-chat-toggle.isams-chat-open { opacity: 0; pointer-events: none; transform: scale(0.5); }
+.isams-chat-toggle.isams-chat-open { opacity: 0; visibility: hidden; pointer-events: none; transform: scale(0.5); }
 .isams-chat-toggle.isams-chat-open i { display: inline-block; transition: transform 0.5s ease; transform: rotate(360deg); }
 .isams-chat-toggle.isams-chat-unread { animation: isams-chat-pulse 2s infinite; }
 @keyframes isams-chat-pulse {

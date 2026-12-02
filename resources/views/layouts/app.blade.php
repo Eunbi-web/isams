@@ -439,6 +439,17 @@
             .grid-2, .grid-3 { grid-template-columns: 1fr; }
         }
 
+        /* ── SMALL MOBILE ── */
+        @media (max-width: 620px) {
+            body { overflow-x: hidden; }
+            .school-badge { display: none; }
+            .main { min-width: 0; }
+            .sg, .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+            .card-header { flex-wrap: wrap; row-gap: 8px; }
+            .topbar { padding: 0 14px; }
+            .card-body { padding: 14px; }
+        }
+
         /* ── ANIMATIONS ── */
         @keyframes fadeInUp {
             from { opacity:0; transform: translateY(16px); }

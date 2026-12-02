@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="{{ asset('js/pjax.js?v=1') }}"></script><script src="{{ asset('js/mdi.js?v=7') }}"></script>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="{{ asset('js/pjax.js?v=1') }}"></script><script src="{{ asset('js/mdi.js?v=8') }}"></script>
 <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}">
 <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('favicon-16x16.png') }}">
@@ -116,6 +116,7 @@ tbody td{padding:11px 13px;font-size:13px;border-bottom:1px solid var(--bd);}tbo
 .d1{animation-delay:.05s}.d2{animation-delay:.1s}.d3{animation-delay:.15s}
 ::-webkit-scrollbar{width:6px;height:6px;}::-webkit-scrollbar-thumb{background:#b0d0b8;border-radius:10px;}
 @media(max-width:900px){.sidebar{transform:translateX(-100%)}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.mob-toggle{display:flex}.g2,.g3{grid-template-columns:1fr}.topbar{padding:0 14px;gap:10px}.page{padding:14px}.tp-sub{display:none}}
+@media(max-width:620px){body{overflow-x:hidden}.main{min-width:0}.school-chip,.sa-chip,.school-badge{display:none}.sg,.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ch{flex-wrap:wrap;row-gap:8px}.elig-banner{flex-wrap:wrap}.tp-title{font-size:15px}}
 .sb-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:99;backdrop-filter:blur(2px);}
 .sb-backdrop.open{display:block;}
 @media(max-width:520px){.notif-wrapper div[id$="NotifDropdown"],#studentNotifDropdown{width:calc(100vw - 20px)!important;}}

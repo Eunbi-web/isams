@@ -265,7 +265,7 @@ $honorLevels   = \App\Http\Controllers\Student\EligibilityController::ACADEMIC_H
         </div>
     </div>
     <div style="padding:20px;">
-        <div style="display:flex;flex-direction:column;gap:9px;">
+        <div style="display:flex;flex-direction:column;gap:9px;" id="rankList">
         @foreach($mapped as $s)
         @php $sfC = $s['score']>=75?'var(--gm)':($s['score']>=50?'var(--warn)':'var(--danger)'); @endphp
         <div style="display:flex;align-items:center;gap:10px;">
@@ -459,6 +459,11 @@ $honorLevels   = \App\Http\Controllers\Student\EligibilityController::ACADEMIC_H
 
 <style>
 @keyframes aiSpin{to{transform:rotate(360deg);}}
+/* Mobile: stack the ranked-scholarship rows so text, bar and badge wrap */
+@media(max-width:620px){
+    #rankList>div{flex-wrap:wrap;}
+    #rankList>div>div:first-child{flex:1 1 100%;}
+}
 </style>
 
 <script>
